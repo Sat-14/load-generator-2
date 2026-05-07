@@ -2,7 +2,7 @@ const io = require('socket.io-client');
 const axios = require('axios');
 
 const ANALYTICS_URL = process.env.ANALYTICS_URL || 'http://localhost:3000';
-const GENERATOR_NAME = 'Load Generator 1';
+const GENERATOR_NAME = 'Load Generator 2';
 
 const socket = io(ANALYTICS_URL);
 
@@ -46,7 +46,7 @@ const http = require('http');
 const PORT = process.env.PORT || 10000;
 const server = http.createServer((req, res) => {
     res.writeHead(200);
-    res.end('Load Generator 1 is running!');
+    res.end('Load Generator 2 is running!');
 });
 
 server.listen(PORT, () => {
